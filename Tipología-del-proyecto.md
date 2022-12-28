@@ -1,0 +1,6 @@
+## Modelo de desarrollo de proyectos
+## Estructura social
+## Organización y estructura social, toma de decisiones y política de contribución
+## Comunidad
+## Curiosidades adicionales
+## Evaluación personal
