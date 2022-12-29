@@ -1,1 +1,1 @@
-* [Inicio](https://github.com/sergiobeltranguerrero/wiki/wiki)
+* [Inicio](/sergiobeltranguerrero/wiki/wiki)
