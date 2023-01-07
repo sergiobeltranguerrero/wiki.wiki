@@ -18,4 +18,12 @@
   - [Metodo de financiación](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#metodo-de-financiaci%C3%B3n)
   - [Modelo de negocio y fuentes de ingresos](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#modelo-de-negocio-y-fuentes-de-ingresos)
   - [Licencias](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#licencias)
+* [Tipología del proyecto](/sergiobeltranguerrero/wiki/wiki/Tipología-del-proyecto)
+  - [Modelo de desarrollo de proyectos](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#modelo-de-desarrollo-de-proyectos)
+  - [Estructura social](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#estructura-social)
+  - [Organización y estructura social, toma de decisiones y política de contribución](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#organizaci%C3%B3n-y-estructura-social-toma-de-decisiones-y-pol%C3%ADtica-de-contribuci%C3%B3n)
+  - [Comunidad](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#comunidad)
+  - [Curiosidades adicionales](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#curiosidades-adicionales)
+  - [Evaluación personal](/sergiobeltranguerrero/wiki/wiki/Tipolog%C3%ADa-del-proyecto#evaluaci%C3%B3n-personal)
+* [Bibliografía](/sergiobeltranguerrero/wiki/wiki/Bibliograf%C3%ADa)
 
