@@ -12,4 +12,10 @@
   - [Herramientas de documentación](/sergiobeltranguerrero/wiki/wiki/Infraestructura-de-soporte-al-desarrollo#herramientas-de-documentaci%C3%B3n)
   - [Herramientas de control de versiones](/sergiobeltranguerrero/wiki/wiki/Infraestructura-de-soporte-al-desarrollo#herramientas-de-control-de-versiones)
   - [Herramientas de seguimiento de errores](/sergiobeltranguerrero/wiki/wiki/Infraestructura-de-soporte-al-desarrollo#herramientas-de-seguimiento-de-errores)
+* [Sistema de negocio](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio)
+  - [Productos o servicios ofrecidos](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#productos-o-servicios-ofrecidos)
+  - [Coste para los usuarios](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#coste-para-los-usuarios)
+  - [Metodo de financiación](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#metodo-de-financiaci%C3%B3n)
+  - [Modelo de negocio y fuentes de ingresos](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#modelo-de-negocio-y-fuentes-de-ingresos)
+  - [Licencias](/sergiobeltranguerrero/wiki/wiki/Sistema-de-negocio#licencias)
 
